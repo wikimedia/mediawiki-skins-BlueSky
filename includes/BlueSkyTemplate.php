@@ -440,8 +440,8 @@ class BlueSkyTemplate extends BaseTemplate {
 
 		// Get page tools (tabs on top in vector/monobook)
 		foreach ( $this->data['content_navigation'] as $navKey => $navBlock ) {
-			// Just use namespaces items as they are, plus stuff
-			if ( $navKey == 'namespaces' ) {
+			// Just use associated-pages items as they are, plus stuff
+			if ( $navKey == 'associated-pages' ) {
 				$sortedPileOfTools['page-primary'] = $navBlock;
 				// Add talk link to bottom too
 				if ( isset( $sortedPileOfTools['page-primary']['talk'] ) ) {
@@ -891,8 +891,26 @@ class BlueSkyTemplate extends BaseTemplate {
 			'id' => 'p-personal',
 			'class' => 'navbar-user',
 			'headerMessage' => 'bluesky-personaltools',
-			'content' => $this->getPersonalTools(),
+			'content' => $this->getPersonalToolsClassic(),
 		] );
+	}
+
+	/**
+	 * Backwards compatibility method to get personal tools the "classic" way, merging
+	 * the user-interface-preferences, user-page, notifications and user-menu menus (T422975).
+	 *
+	 * @return array
+	 */
+	private function getPersonalToolsClassic() {
+		$cNav = $this->get( 'content_navigation' );
+		$personalTools = array_merge(
+			$cNav['user-interface-preferences'],
+			$cNav['user-page'],
+			$cNav['notifications'],
+			$cNav['user-menu']
+		);
+
+		return $this->getSkin()->getPersonalToolsForMakeListItem( $personalTools );
 	}
 
 	/**
