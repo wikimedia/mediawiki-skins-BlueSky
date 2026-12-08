@@ -1,0 +1,18 @@
+{
+	"@metadata": {
+		"authors": [
+			"Srf123"
+		]
+	},
+	"bluesky-navbar-edit": "ಸಂಪಾದಿಸಿ",
+	"bluesky-messages": "ಸಂದೇಶಗಳು",
+	"bluesky-admin": "ನಿರ್ವಾಹಕ",
+	"bluesky-toc-sections": "ವಿಭಾಗಗಳು",
+	"bluesky-home": "ಮುಖ್ಯಪುಟ",
+	"bluesky-breadcrumbs-nsspecial": "[[Special:SpecialPages|ವಿಶೇಷ ಪುಟಗಳು]]",
+	"bluesky-breadcrumbs-nsfile": "[[Special:ListFiles|ಕಡತಗಳು]]",
+	"bluesky-breadcrumbs-nstemplate": "[{{fullurl:Special:PrefixIndex|namespace=10}} ಟೆಂಪ್ಲೇಟುಗಳು]",
+	"bluesky-breadcrumbs-nscategory": "[[Special:Categories|ವರ್ಗಗಳು]]",
+	"bluesky-article-info": "ಲೇಖನದ ಮಾಹಿತಿ",
+	"bluesky-page-info": "ಪುಟದ ಮಾಹಿತಿ"
+}
