@@ -1,11 +1,36 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"bluesky-desc": "سکن اصل وچ 2013 دے آخر دے wikiHow سکن دے موجودہ ورژن تے مبنی ہے، موبائل مدد، ٻیاں ایکسٹینشناں نال ودھیا باہمی کم، تے تھیمز جیہیں نویاں خصوصیات دے نال۔",
+	"bluesky-editthis": "ایہ صفحہ سودھو",
+	"bluesky-viewsource": "ایں صفحے دا ماخذ ݙیکھو",
+	"bluesky-navbar-edit": "سودھو",
 	"bluesky-personaltools": "پروفائل",
 	"bluesky-messages": "سنیہے",
+	"bluesky-notifications-new-talk": "تساڈے کول $1 نویں ڳالھ {{PLURAL:$1|پیغام}} ہن۔",
+	"bluesky-notifications-none": "ایں ویلے تساڈے کول کوئی اطلاع کائنی۔ پراݨے پیغام ݙیکھݨ کیتے اپݨے [[$1|ڳالھ صفحے]] تے ونڄو۔",
+	"bluesky-notifications-no-talk": "پراݨے پیغام ݙیکھݨ کیتے اپݨے [[$1|ڳالھ صفحے]] تے ونڄو۔",
+	"bluesky-unread-notifications": "{{PLURAL:$1|ہک کائنی پڑھیا|$1 کائنی پڑھے}}",
+	"bluesky-pagelog": "ایں صفحے دے لاگ",
+	"bluesky-page": "صفحہ اوزار",
 	"bluesky-admin": "ایڈمن",
+	"bluesky-page-edited": "صفحہ آخری سودھا {{int:ago|$1}}",
+	"bluesky-page-edited-user": "صفحہ آخری سودھا {{int:ago|$1}}، $2 ولوں",
+	"bluesky-toc-sections": "حصے",
+	"bluesky-home": "گھر",
+	"bluesky-breadcrumbs-nsspecial": "[[Special:SpecialPages|خاص صفحے]]",
+	"bluesky-breadcrumbs-nsproject": "[{{fullurl:Special:PrefixIndex|namespace=4}} منصوبہ صفحے]",
+	"bluesky-breadcrumbs-nsproject-talk": "[{{fullurl:Special:PrefixIndex|namespace=5}} منصوبہ ڳالھ مہاڑ صفحے]",
+	"bluesky-breadcrumbs-nsfile": "[[Special:ListFiles|فائلاں]]",
+	"bluesky-breadcrumbs-nstemplate": "[{{fullurl:Special:PrefixIndex|namespace=10}} سانچے]",
+	"bluesky-breadcrumbs-nscategory": "[[Special:Categories|کیٹیگریاں]]",
+	"bluesky-breadcrumbs-nsdefault": "[{{fullurl:Special:PrefixIndex|namespace={{NAMESPACENUMBER}}}} {{NAMESPACE}} صفحے]",
+	"bluesky-article-info": "مضمون ڄاݨکاری",
+	"bluesky-page-info": "صفحہ ڄاݨکاری",
+	"bluesky-footer-tools": "ودھ صفحہ اوزار",
 	"bluesky-menu": "مینو"
 }
